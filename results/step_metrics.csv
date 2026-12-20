@@ -1,0 +1,3 @@
+mode,min_v,max_v,sag_from_24v,overshoot_above_24v
+open_loop,21.09,25.703,2.91,1.703
+closed_loop_pid,17.784,25.179,1.639,1.179
